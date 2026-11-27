@@ -1,0 +1,5 @@
+Sources: 842 EFTs | feed completeness 94.77% | 44 missing recovered (30 reportable)
+Reportable: 574 (526 single >= 10,000 CAD, 48 24-hour rule)
+Rejections: 38 (6.6%) -> auto-corrected 23, manual 15 (2.6%), duplicates suppressed 1
+Investigations: 5 STR indicators, 2 listed-person matches
+Outputs: output/EFT_Reporting_Controls.xlsx, output/dashboard.html

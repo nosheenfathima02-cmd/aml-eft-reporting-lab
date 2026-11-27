@@ -1,0 +1,30 @@
+{
+  "transactions_in_sources": 842,
+  "feed_completeness_pct": 94.77,
+  "missing_from_feed_recovered": 44,
+  "missing_by_cause": {
+    "CUST-B / sub-ledger FX": 44
+  },
+  "reportable_efts": 574,
+  "reportable_single": 526,
+  "reportable_24h_rule": 48,
+  "reportable_recovered_from_gap": 30,
+  "duplicates_suppressed": 1,
+  "would_be_rejected": 38,
+  "rejection_rate_before_pct": 6.6,
+  "auto_corrected": 23,
+  "manual_review": 15,
+  "rejection_rate_after_pct": 2.6,
+  "manual_at_risk_of_deadline": 14,
+  "rejection_reasons": {
+    "R04 Address missing": 11,
+    "R03 Invalid country code": 8,
+    "R05 Invalid date/time format": 6,
+    "R07 Invalid BIC format": 5,
+    "R06 Invalid amount format": 4,
+    "R02 Beneficiary name missing": 4
+  },
+  "str_indicators": 5,
+  "listed_person_matches": 2,
+  "as_of": "2026-11-02"
+}
